@@ -4,6 +4,8 @@
 [![Use this template](https://img.shields.io/badge/Use_this_template-238636?style=for-the-badge&logo=github&logoColor=white)](https://github.com/zjin73/LiquidGlass-Academic-Template/generate)
 
 [![Share on X](https://img.shields.io/badge/Share_on_X-000000?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/intent/tweet?text=LiquidGlass%20Academic%20Template&url=https%3A%2F%2Fgithub.com%2Fzjin73%2FLiquidGlass-Academic-Template)
+
+
 A lightweight, responsive academic website template for GitHub Pages. The project uses plain HTML, CSS, JavaScript, and structured Markdown content without a runtime framework or database.
 
 The visual system includes a Liquid Glass interface, responsive desktop/mobile layouts, publication filtering, automatically collected keyword filters, Markdown-rendered content sections, and lightweight motion with reduced-motion support.
