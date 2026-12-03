@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Academic Portfolio</title>
+  <meta name="description" content="A Markdown-driven academic portfolio template." />
+  <link rel="stylesheet" href="assets/css/styles.css?v=554fc0ca8232" />
+  <script>
+    (function () {
+      try {
+        if (localStorage.getItem('zj-theme') === 'dark') {
+          document.documentElement.classList.add('dark');
+        }
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <canvas id="constellation-canvas" aria-hidden="true"></canvas>
+
+  <!-- Centered Slim Floating Liquid Glass Capsule Navbar (No Name; Dark Toggle on Right) -->
+  <header class="site-header">
+    <div class="header-inner">
+      <nav id="desktop-nav" aria-label="Primary" class="liquid-dock desktop-nav">
+        <div id="nav-slider" class="nav-slider"></div>
+        <a href="#about-me" class="nav-pill active" data-section="about-me">About Me</a>
+        <a href="#research" class="nav-pill" data-section="research">Research</a>
+        <a href="#experience" class="nav-pill" data-section="experience">Experience</a>
+        <a href="#opensource" class="nav-pill" data-section="opensource">Open Source</a>
+      </nav>
+
+      <button id="mobile-menu-btn" type="button" aria-label="Toggle Menu" class="liquid-dock apple-spring mobile-menu-btn">
+        <span id="mobile-menu-icon"></span>
+        <span>Menu</span>
+      </button>
+
+      <div class="theme-toggle-wrap">
+        <button id="theme-toggle" type="button" aria-label="Toggle Light/Dark Theme" class="liquid-dock apple-spring theme-toggle-btn"></button>
+      </div>
+    </div>
+
+    <div id="mobile-menu" class="mobile-menu liquid-glass hidden">
+      <div class="mobile-menu-grid">
+        <a href="#about-me" class="mobile-nav-link nav-pill">About Me</a>
+        <a href="#research" class="mobile-nav-link nav-pill">Research</a>
+        <a href="#experience" class="mobile-nav-link nav-pill">Experience</a>
+        <a href="#opensource" class="mobile-nav-link nav-pill">Open Source</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Asymmetric 2-Column Layout (Desktop & Tablet) / Vertical Stacked Modules (Mobile) -->
+  <div class="page-shell">
+    <div class="page-layout">
+      <aside class="sidebar">
+        <div id="profile-root" class="liquid-glass profile-card"></div>
+
+        <div class="liquid-glass news-card">
+          <div class="news-card-head">
+            <h2 class="section-title">News</h2>
+            <button type="button" id="open-news-btn" class="apple-spring timeline-open-btn">
+              <span>Timeline</span>
+              <span id="news-expand-icon"></span>
+            </button>
+          </div>
+          <div id="sidebar-news-list" class="sidebar-news-list"></div>
+        </div>
+      </aside>
+
+      <main class="main-column">
+        <section id="about-me" class="liquid-glass content-group section-group reveal-section visible">
+          <div id="about" class="content-subsection">
+            <h2 class="section-title mb-4">About</h2>
+            <div id="about-root"></div>
+          </div>
+          <div id="statement" class="content-subsection">
+            <h2 class="section-title mb-4">Statement</h2>
+            <div id="statement-root"></div>
+          </div>
+        </section>
+
+        <section id="research" class="liquid-glass content-group section-group reveal-section">
+          <div id="publications" class="content-subsection">
+          <div class="pub-header-row">
+            <div style="display:flex;align-items:center;gap:0.75rem;flex-wrap:wrap">
+              <h2 class="section-title">Publications</h2>
+              <span id="pub-count" class="pub-count-label"></span>
+            </div>
+            <div class="pub-header-right">
+              <div id="keyword-dropdown" class="kw-island-anchor">
+                <div id="kw-island" class="kw-island">
+                  <div class="kw-island-bar">
+                    <button type="button" id="kw-toggle" aria-expanded="false" class="kw-island-trigger">
+                      <span class="kw-dot"></span>
+                      <span id="kw-label">Keywords</span>
+                      <span id="kw-chevron" class="kw-chevron"></span>
+                    </button>
+                    <button type="button" id="kw-clear" aria-label="Clear keyword filter" class="kw-clear hidden"></button>
+                  </div>
+                  <div class="kw-island-expand">
+                    <div class="kw-island-expand-inner">
+                      <div id="kw-options" class="kw-island-chips"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div id="pub-category-bar" class="pub-category-bar" role="group" aria-label="Filter by category"></div>
+          <div id="pub-list" class="pub-list"></div>
+          </div>
+          <div id="presentations" class="content-subsection">
+            <div class="section-head-split">
+              <h2 class="section-title">Presentations</h2>
+              <span id="presentations-count" class="count-mono"></span>
+            </div>
+            <div id="presentation-category-bar" class="pub-category-bar presentation-category-bar" role="group" aria-label="Filter presentations by type"></div>
+            <div id="presentations-root"></div>
+          </div>
+        </section>
+
+        <section id="experience" class="liquid-glass content-group section-group reveal-section">
+          <div id="education" class="content-subsection">
+            <h2 class="section-title mb-5">Education</h2>
+            <div id="education-root"></div>
+          </div>
+          <div id="internships-jobs" class="content-subsection">
+            <h2 class="section-title mb-5">Internships &amp; Jobs</h2>
+            <div id="experience-root"></div>
+          </div>
+          <div id="teaching" class="content-subsection">
+            <div class="section-head-split">
+              <h2 class="section-title">Teaching</h2>
+              <span id="teaching-count" class="count-mono"></span>
+            </div>
+            <div id="teaching-root"></div>
+          </div>
+          <div id="service" class="content-subsection">
+            <div class="section-head-split">
+              <h2 class="section-title">Service</h2>
+              <span id="service-count" class="count-mono"></span>
+            </div>
+            <div id="service-root"></div>
+          </div>
+        </section>
+
+        <section id="opensource" class="liquid-glass content-group section-group reveal-section">
+          <div class="content-subsection">
+            <h2 class="section-title mb-4">Open Source</h2>
+            <div id="opensource-root"></div>
+          </div>
+        </section>
+
+        <section id="contact" class="liquid-glass contact-panel">
+          <div id="contact-root"></div>
+        </section>
+
+        <footer class="liquid-glass site-footer">
+          <div id="footer-copy">© 2026 Your Name · Built on GitHub Pages</div>
+          <a href="#about-me" class="back-top-link">
+            <span>Back to top</span>
+            <span id="back-top-icon"></span>
+          </a>
+        </footer>
+      </main>
+    </div>
+  </div>
+
+  <!-- Face-in-Face News Timeline Modal -->
+  <div id="news-modal" class="news-modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="news-modal-title">
+    <div class="news-modal-panel">
+      <div class="news-modal-head">
+        <h2 id="news-modal-title" class="section-title">News &amp; Milestones</h2>
+        <button type="button" id="close-news-btn" aria-label="Close News Modal" class="apple-spring modal-close-btn"></button>
+      </div>
+      <div class="news-modal-body">
+        <div id="modal-news-timeline" class="timeline-rail"></div>
+      </div>
+      <div class="news-modal-foot">
+        <button type="button" id="close-news-footer-btn" class="apple-spring modal-done-btn">Done</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast (Used only for BibTeX Copy feedback) -->
+  <div id="toast" role="status" aria-live="polite" class="toast-banner">
+    <span class="toast-dot"></span>
+    <span id="toast-text">Copied</span>
+  </div>
+
+  <script src="assets/data/bundle.js?v=dbca78eb581b" defer></script>
+  <script src="assets/js/icons.js?v=4a888cd874b5" defer></script>
+  <script src="assets/js/md-parser.js?v=7e7418944abf" defer></script>
+  <script src="assets/js/content-loader.js?v=26bfbc5e20bc" defer></script>
+  <script src="assets/js/mesh.js?v=cc36652aa953" defer></script>
+  <script src="assets/js/renderers.js?v=0d537bbba7d8" defer></script>
+  <script src="assets/js/app.js?v=1f838e81b018" defer></script>
+</body>
+</html>
