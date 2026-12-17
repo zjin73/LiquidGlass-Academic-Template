@@ -1,5 +1,4 @@
 
-[![Live Demo](https://zjin73.github.io/LiquidGlass-Academic-Template/)
 [![Use this template](https://img.shields.io/badge/Use_this_template-238636?style=for-the-badge&logo=github&logoColor=white)](https://github.com/zjin73/LiquidGlass-Academic-Template/generate)
 [![Share on X](https://img.shields.io/badge/Share_on_X-000000?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/intent/tweet?text=LiquidGlass%20Academic%20Template&url=https%3A%2F%2Fgithub.com%2Fzjin73%2FLiquidGlass-Academic-Template)
 
@@ -23,7 +22,7 @@
 </p>
 
 <p>
-<a href="https://YOUR_USERNAME.github.io/YOUR_REPO/"><b>🚀 Live Demo</b></a> ·
+<a href="[https://YOUR_USERNAME.github.io/YOUR_REPO/](https://zjin73.github.io/LiquidGlass-Academic-Template/)"><b>🚀 Live Demo</b></a> ·
 <a href="https://github.com/YOUR_USERNAME/YOUR_REPO/fork"><b>🍴 Fork &amp; Deploy</b></a> ·
 <a href="content/MAINTENANCE.md"><b>📖 Maintenance Guide (ZH/EN)</b></a> ·
 <a href="https://github.com/YOUR_USERNAME/YOUR_REPO/issues/new"><b>🐛 Issues &amp; Ideas</b></a>
